@@ -1,0 +1,13 @@
+.col{
+    border:3px solid;
+}
+
+#col1{
+    border:3px solid;
+    font-size: 30px;
+    color: red;
+}
+
+h2{
+    text-align: center;
+}
